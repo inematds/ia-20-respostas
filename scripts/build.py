@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Monta guia/index.html (PT), guia/en/ e guia/es/ a partir de conteudo/<lang>.json.
-Uso: python3 scripts/build.py   (gera os idiomas cujo JSON existir)"""
+Uso: python3 scripts/build.py [pt en es]   (sem argumento: todos os idiomas cujo JSON existir)
+Também gera uma página por pergunta em guia/[<lang>/]p/<id>/ quando a pergunta tem "detalhe"."""
 import json, html, pathlib
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -68,6 +69,7 @@ a.card{color:var(--txt);transition:border-color .2s,transform .2s}a.card:hover{b
 .rapido li:before{content:counter(q,decimal-leading-zero);font-family:Sora;font-weight:800;color:var(--amb);font-size:.95rem}
 .rapido a{color:var(--txt);font-weight:600;font-family:Sora;font-size:.95rem;line-height:1.35}.rapido a:hover{color:var(--amb)}
 .rapido span{display:block;color:var(--mut);font-size:.9rem;margin-top:.25em}
+.rapido span a.det{display:inline;font-family:Inter;font-weight:600;font-size:.85rem;color:var(--amb);white-space:nowrap}
 .sec-h{display:flex;align-items:center;gap:12px;margin-bottom:1.6em}.sec-h .ic{font-size:1.8rem}
 .q{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:34px;padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:70px}
 .q:first-of-type{border-top:none}
@@ -136,6 +138,44 @@ body.light .q .curta{background:#fff8d6;border-color:#f3d97a}
 .topo{display:inline-block;margin-top:10px;font-size:.85rem;color:var(--mut)}
 footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
 .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:3px}
+/* detalhe + relacionados */
+.q .acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:1.4em}
+.btn.mais{font-size:.92rem}
+ul.rel{list-style:none;margin:.4em 0 0;padding:0;display:grid;gap:8px}
+ul.rel li a{display:flex;gap:10px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;color:var(--txt);transition:border-color .2s}
+ul.rel li a:hover{border-color:var(--amb)}
+ul.rel .tp{flex:0 0 auto;font-family:Sora;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#1a1206;background:#FACC15;border-radius:6px;padding:.15em .5em}
+ul.rel .tp.curso{background:var(--sky);color:#04121c}
+ul.rel .nm{font-family:Sora;font-weight:600;font-size:.92rem}
+ul.rel .ds{display:block;color:var(--mut);font-size:.86rem;font-weight:400;font-family:Inter;margin-top:.15em}
+.rel-vazio,.rel-nota{color:var(--mut);font-size:.88rem;margin:.4em 0 0}
+.det{max-width:820px;margin:0 auto;padding:0 22px}
+.det .volta{display:inline-block;margin:28px 0 18px;color:var(--mut);font-size:.9rem}.det .volta:hover{color:var(--amb)}
+.det h1{font-size:clamp(1.7rem,4.4vw,2.5rem);font-weight:800;letter-spacing:-.02em;margin:.35em 0 .7em}
+.det .curta{background:rgba(250,204,21,.08);border:1px solid rgba(250,204,21,.35);border-left:4px solid #FACC15;border-radius:12px;padding:14px 16px;font-weight:600;font-size:1.06rem}
+body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
+.det .curta small{display:block;font-family:Sora;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amb);font-weight:600;margin-bottom:.3em}
+.det figure{margin:24px 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:var(--bg2)}
+.det figure img{width:100%;height:100%;object-fit:cover;display:block}
+.det .intro{font-size:1.12rem;line-height:1.7}
+.det h2{font-size:clamp(1.25rem,2.8vw,1.55rem);font-weight:800;letter-spacing:-.015em;margin:1.8em 0 .5em}
+.det p{margin:.6em 0;max-width:70ch}
+.det .lbl{font-family:Sora;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600;margin:2em 0 .5em}
+.det .ex{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:12px;padding:14px 16px;margin:1em 0}
+.det .ex small{display:block;font-family:Sora;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);font-weight:600;margin-bottom:.3em}
+.det ol.passos{counter-reset:p;list-style:none;padding:0;margin:.4em 0}
+.det ol.passos li{counter-increment:p;position:relative;padding:.55em 0 .55em 2.6em;border-bottom:1px solid var(--line)}
+.det ol.passos li:before{content:counter(p);position:absolute;left:0;top:.5em;width:1.8em;height:1.8em;border-radius:8px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.det ul.erros,.det ul.pontos{list-style:none;padding:0;margin:.4em 0}
+.det ul.erros li,.det ul.pontos li{position:relative;padding:.4em 0 .4em 1.7em}
+.det ul.erros li:before{content:"✗";position:absolute;left:0;color:var(--bad);font-weight:700}
+.det ul.pontos li:before{content:"→";position:absolute;left:0;color:var(--amb);font-weight:700}
+.det .diag{margin:1.4em 0}
+.det .pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:40px 0 50px}
+.det .pn a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--txt);font-family:Sora;font-weight:600;font-size:.9rem;line-height:1.35}
+.det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
+.det .pn a.nx{text-align:right;grid-column:2}
+@media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
 """
 
 JS = r"""
@@ -195,6 +235,136 @@ def diag(d, ui):
     return h + "</div>"
 
 
+FONTES = '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">'
+TIPO = {"projeto": "rel_projeto", "curso": "rel_curso"}
+
+
+def carrega_rel(lang):
+    base = json.loads((RAIZ / "conteudo/relacionados.json").read_text())
+    tr = RAIZ / f"conteudo/relacionados.{lang}.json"
+    if lang != "pt" and tr.exists():
+        t = json.loads(tr.read_text())
+        for qid, itens in base.items():
+            for x, y in zip(itens, t.get(qid, [])):
+                x["nome"], x["d"] = y.get("nome", x["nome"]), y.get("d", x["d"])
+    if lang != "pt":
+        for itens in base.values():
+            for x in itens:
+                if x.get("i18n"):
+                    x["url"] = x["url"] + lang + "/"
+    return base
+
+
+def rel_html(itens, ui, lang, desc=True):
+    if not itens:
+        return f'<p class="rel-vazio">{ui["rel_vazio"]}</p>'
+    lis = "".join(
+        f'<li><a href="{E(x["url"])}" target="_blank" rel="noopener"><span class="tp {x["t"]}">{E(ui[TIPO[x["t"]]])}</span>'
+        f'<span><span class="nm">{E(x["nome"])}</span>' + (f'<span class="ds">{E(x["d"])}</span>' if desc else "") + "</span></a></li>"
+        for x in itens)
+    nota = ""
+    if lang != "pt" and any(not x.get("i18n") for x in itens):
+        nota = f'<p class="rel-nota">{E(ui["rel_nota"])}</p>'
+    return f'<ul class="rel">{lis}</ul>{nota}'
+
+
+def seletor(sub, para):
+    """para(lang) -> href relativo para o mesmo conteúdo noutro idioma"""
+    return "".join(f'<a{" class=\"on\"" if (l or "") == sub else ""} href="{para(l)}">{l.upper() if l else "PT"}</a>' for l in ("", "en", "es"))
+
+
+def cabeca(ui, hl, title, desc, og, alt_rel):
+    alts = "".join(f'<link rel="alternate" hreflang="{h}" href="{BASE}{p}{alt_rel}">' for h, p in (("pt-BR", ""), ("en", "en/"), ("es", "es/")))
+    return f"""<!DOCTYPE html>
+<html lang="{hl}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(title)}</title>
+<meta name="description" content="{E(desc)}">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:image" content="{og}">
+{alts}
+{FONTES}
+<style>{CSS}</style>
+</head>
+<body>"""
+
+
+def barra(ui, sel, inicio, links=""):
+    return f"""<nav><div class="wrap">
+  <a class="brand" href="{inicio}"><span class="emoji">💬</span> {E(ui["brand"])}</a>
+  <span class="sep">|</span>
+  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <div class="links">
+    {links}
+    <span class="lang">{sel}</span>
+    <button class="tgl" id="themeToggle" aria-label="{E(ui["toggle"])}" title="{E(ui["toggle"])}">🌙</button>
+    <a class="btn" href="{REPO}" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></nav>"""
+
+
+def rodape(ui):
+    return f"""<footer><div class="wrap">
+  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
+  <p style="margin-top:18px">{E(ui["brand"])} · {E(ui["rodape"])} · <a href="{REPO}">inematds/{SLUG}</a> · <a href="https://inema.club">INEMA.CLUB</a></p>
+</div></footer>
+<script>{JS}</script>
+</body>
+</html>
+"""
+
+
+def pagina_detalhe(c, q, i, qs, rel, lang, sub, secs):
+    ui = c["ui"]; hl = LANGS[lang][0]; n = i + 1; qid = q["id"]
+    suf = f"-{sub}" if sub else ""
+    raiz_lang = "../../"                      # volta para guia/ ou guia/<lang>/
+    a = ("../../../" if sub else "../../") + "assets"
+    para = lambda l: ("../../" if sub else "../../") + ("" if not sub else "../") + (f"{l}/" if l else "") + f"p/{qid}/"
+    sel = seletor(sub, para)
+    dt = q.get("detalhe") or {}
+    s = secs[q["secao"]]
+    corpo = "".join(f'<h2>{E(x["t"])}</h2>' + "".join(f"<p>{E(y)}</p>" for y in x["p"]) for x in dt.get("secoes", []))
+    ex = f'<div class="ex"><small>{E(ui["det_exemplo"])}</small>{E(dt["exemplo"])}</div>' if dt.get("exemplo") else ""
+    passos = ("<div class=\"lbl\">" + E(ui["det_passos"]) + '</div><ol class="passos">' + "".join(f"<li>{E(x)}</li>" for x in dt["passos"]) + "</ol>") if dt.get("passos") else ""
+    erros = ("<div class=\"lbl\">" + E(ui["det_erros"]) + '</div><ul class="erros">' + "".join(f"<li>{E(x)}</li>" for x in dt["erros"]) + "</ul>") if dt.get("erros") else ""
+    pt = "".join(f"<li>{E(x)}</li>" for x in q["pontos"])
+    tx = "".join(f"<p>{E(x)}</p>" for x in q["texto"])
+    pn = ""
+    if i > 0:
+        pv = qs[i - 1]; pn += f'<a class="pv" href="../{pv["id"]}/"><small>← {E(ui["det_anterior"])}</small>{E(pv["p"])}</a>'
+    if i < len(qs) - 1:
+        nx = qs[i + 1]; pn += f'<a class="nx" href="../{nx["id"]}/"><small>{E(ui["det_proxima"])} →</small>{E(nx["p"])}</a>'
+    title = f'{q["p"]} — {ui["brand"]}'
+    doc = cabeca(ui, hl, title, q["curta"], f"{BASE}assets/img/{qid}.jpg", f"p/{qid}/")
+    doc += barra(ui, sel, f"{raiz_lang}#top", f'<a class="sec" href="{raiz_lang}#rapido">{E(ui["nav_perguntas"])}</a>')
+    doc += f"""
+<main class="det">
+  <a class="volta" href="{raiz_lang}#{qid}">← {E(ui["det_voltar"])}</a><br>
+  <span class="chip">{E(ui["pergunta"])} {n:02d} · {s["emoji"]} {E(s["titulo"])}</span>
+  <h1>{E(q["p"])}</h1>
+  <div class="curta"><small>{E(ui["curta"])}</small>{E(q["curta"])}</div>
+  <figure><img src="{a}/img/{qid}.jpg" alt="{E(ui["img_alt"])} {n}: {E(q["p"])}" width="1280" height="720"></figure>
+  {f'<p class="intro">{E(dt["intro"])}</p>' if dt.get("intro") else ""}
+  <div class="lbl">{E(ui["det_resposta"])}</div>{tx}
+  {corpo}
+  {ex}
+  {diag(q["diag"], ui)}
+  {passos}
+  {erros}
+  <div class="lbl">{E(ui["guardar"])}</div><ul class="pontos">{pt}</ul>
+  <div class="lbl">{E(ui["rel_titulo"])}</div>{rel_html(rel.get(qid, []), ui, lang)}
+  <nav class="pn" aria-label="{E(ui["nav_perguntas"])}">{pn}</nav>
+</main>
+"""
+    doc += rodape(ui)
+    out = RAIZ / ("guia/" + (f"{sub}/" if sub else "") + f"p/{qid}/index.html")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(doc)
+
+
 def build(lang):
     src = RAIZ / f"conteudo/{lang}.json"
     if not src.exists():
@@ -204,15 +374,11 @@ def build(lang):
     pre = "../" if sub else ""
     suf = f"-{sub}" if sub else ""
     a = f"{pre}assets"
-    if sub == "":
-        sel = '<a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a>'
-    elif sub == "en":
-        sel = '<a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a>'
-    else:
-        sel = '<a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a>'
+    sel = seletor(sub, lambda l: (pre + (f"{l}/" if l else "")) if l != sub else "./")
     secs = {s["id"]: s for s in c["secoes"]}
     qs = c["perguntas"]
     num = {q["id"]: i + 1 for i, q in enumerate(qs)}
+    rel = carrega_rel(lang)
 
     cards = ""
     for s in c["secoes"]:
@@ -221,7 +387,7 @@ def build(lang):
         alvo = f"#sec-{s['id']}" if ids else "#recursos"
         cards += f'<a class="card" href="{alvo}"><span class="ic">{s["emoji"]}</span><span class="n">{E(rng)}</span><h3>{E(s["titulo"])}</h3><p>{E(s["resumo"])}</p></a>'
 
-    rap = "".join(f'<li><div><a href="#{q["id"]}">{E(q["p"])}</a><span>{E(q["curta"])}</span></div></li>' for q in qs)
+    rap = "".join(f'<li><div><a href="#{q["id"]}">{E(q["p"])}</a><span>{E(q["curta"])}' + (f' <a class="det" href="p/{q["id"]}/">{E(ui["det_rapido"])} →</a>' if q.get("detalhe") else "") + '</span></div></li>' for q in qs)
 
     blocos = ""
     for s in c["secoes"]:
@@ -233,6 +399,7 @@ def build(lang):
             n = num[q["id"]]
             tx = "".join(f"<p>{E(p)}</p>" for p in q["texto"])
             pt = "".join(f"<li>{E(p)}</li>" for p in q["pontos"])
+            mais = f'<div class="acoes"><a class="btn mais" href="p/{q["id"]}/">{E(ui["det_link"])} →</a><a class="topo" href="#rapido">↑ {E(ui["rapido_titulo"])}</a></div>' if q.get("detalhe") else f'<a class="topo" href="#rapido">↑ {E(ui["rapido_titulo"])}</a>'
             blocos += (f'<article class="q" id="{q["id"]}"><div class="side">'
                        f'<figure><img src="{a}/img/{q["id"]}.jpg" alt="{E(ui["img_alt"])} {n}: {E(q["p"])}" loading="lazy" width="1280" height="720"></figure>'
                        f'{diag(q["diag"], ui)}</div><div>'
@@ -240,44 +407,16 @@ def build(lang):
                        f'<div class="curta"><small>{E(ui["curta"])}</small>{E(q["curta"])}</div>'
                        f'<div class="lbl">{E(ui["explica"])}</div><div class="texto">{tx}</div>'
                        f'<div class="lbl">{E(ui["guardar"])}</div><ul class="pontos">{pt}</ul>'
-                       f'<a class="topo" href="#rapido">↑ {E(ui["rapido_titulo"])}</a></div></article>')
+                       f'<div class="lbl">{E(ui["rel_titulo"])}</div>{rel_html(rel.get(q["id"], []), ui, lang, desc=False)}'
+                       f'{mais}</div></article>')
         blocos += "</div></section>"
 
     ferr = "".join(f'<div class="card"><h3>{E(f["t"])}</h3><p>{E(f["d"])}</p></div>' for f in c["ferramentas"])
     rec = secs["recursos"]
 
-    doc = f"""<!DOCTYPE html>
-<html lang="{hl}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(ui["title"])}</title>
-<meta name="description" content="{E(ui["description"])}">
-<meta property="og:title" content="{E(ui["title"])}">
-<meta property="og:description" content="{E(ui["description"])}">
-<meta property="og:image" content="{BASE}assets/banner{suf}.jpg">
-<link rel="alternate" hreflang="pt-BR" href="{BASE}">
-<link rel="alternate" hreflang="en" href="{BASE}en/">
-<link rel="alternate" hreflang="es" href="{BASE}es/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>{CSS}</style>
-</head>
-<body>
-<nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">💬</span> {E(ui["brand"])}</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="#secoes">{E(ui["nav_secoes"])}</a>
-    <a class="sec" href="#rapido">{E(ui["nav_perguntas"])}</a>
-    <a class="sec" href="#recursos">{E(ui["nav_ferramentas"])}</a>
-    <span class="lang">{sel}</span>
-    <button class="tgl" id="themeToggle" aria-label="{E(ui["toggle"])}" title="{E(ui["toggle"])}">🌙</button>
-    <a class="btn" href="{REPO}" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
+    doc = cabeca(ui, hl, ui["title"], ui["description"], f"{BASE}assets/banner{suf}.jpg", "")
+    doc += barra(ui, sel, "#top", f'<a class="sec" href="#secoes">{E(ui["nav_secoes"])}</a>\n    <a class="sec" href="#rapido">{E(ui["nav_perguntas"])}</a>\n    <a class="sec" href="#recursos">{E(ui["nav_ferramentas"])}</a>')
+    doc += f"""
 
 <header class="hero" id="top"><div class="glow"></div><div class="wrap">
   <div>
@@ -319,21 +458,19 @@ def build(lang):
   <div class="aviso">{E(ui["aviso"])}</div>
 </div></section>
 
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">{E(ui["brand"])} · {E(ui["rodape"])} · <a href="{REPO}">inematds/{SLUG}</a> · <a href="https://inema.club">INEMA.CLUB</a></p>
-</div></footer>
-<script>{JS}</script>
-</body>
-</html>
 """
+    doc += rodape(ui)
     p = RAIZ / out
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(doc)
+    for i, q in enumerate(qs):
+        if q.get("detalhe"):
+            pagina_detalhe(c, q, i, qs, rel, lang, sub, secs)
     return out
 
 
 if __name__ == "__main__":
-    for l in LANGS:
+    import sys
+    for l in (sys.argv[1:] or LANGS):
         r = build(l)
         print(("ok  " + r) if r else f"--  {l} (sem conteudo/{l}.json)")
