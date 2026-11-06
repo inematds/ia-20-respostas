@@ -1,0 +1,792 @@
+{
+ "lang": "es",
+ "ui": {
+  "title": "IA en la práctica: 20 respuestas — herramientas, consultoría, seguridad y modelos locales",
+  "description": "20 preguntas que se hacen hoy quienes trabajan con IA, respondidas con texto breve, explicación, imagen e ilustración animada: flujos en la computadora, consultoría, recaudación de fondos, seguridad y modelos locales.",
+  "brand": "IA en la práctica",
+  "nav_secoes": "Secciones",
+  "nav_perguntas": "Preguntas",
+  "nav_ferramentas": "Herramientas",
+  "toggle": "Cambiar tema",
+  "hero_chip": "20 preguntas · 8 temas",
+  "hero_titulo": "IA en la práctica: <span class=\"amb\">20 respuestas</span> directas",
+  "hero_lead": "Herramientas en la computadora, consultoría, dinero, seguridad y modelos locales: cada respuesta incluye texto breve, explicación e ilustración animada.",
+  "cta1": "Ver las preguntas",
+  "cta2": "Ver en GitHub",
+  "hero_alt": "Banner de IA en la práctica: 20 respuestas",
+  "resumo_chip": "En resumen",
+  "resumo": "Esta página reúne 20 preguntas que aparecen cada semana entre quienes trabajan con inteligencia artificial: cómo organizar las herramientas en la computadora, dónde están las oportunidades de servicios, cuánto capital recaudar, cómo probar la seguridad de forma responsable y qué modelo ejecutar en la propia máquina. Cada pregunta tiene una respuesta breve para quienes tienen prisa, una explicación para quienes quieren entender, una imagen y una ilustración animada que resume la idea. No hace falta instalar nada: solo hay que leer, en orden o ir directamente al tema que interesa.",
+  "secoes_chip": "Los 8 temas",
+  "secoes_titulo": "Elige por dónde empezar",
+  "secoes_sub": "Las preguntas están agrupadas en ocho temas. Toca un tema para ir directamente a sus preguntas.",
+  "grade_alt": "Los ocho temas de las 20 respuestas",
+  "rapido_chip": "¿Tienes prisa?",
+  "rapido_titulo": "Las 20 respuestas en una línea",
+  "rapido_sub": "Lee solo la respuesta breve. Toca una pregunta para ir a la explicación completa.",
+  "curta": "Respuesta breve",
+  "explica": "Explicación",
+  "guardar": "Para recordar",
+  "ilustra": "La idea en una imagen",
+  "pergunta": "Pregunta",
+  "topo": "Volver arriba",
+  "ferramentas_chip": "Mencionadas en las respuestas",
+  "ferramentas_titulo": "Herramientas y recursos",
+  "ferramentas_sub": "Lo que aparece en las respuestas y para qué sirve. Ninguna es obligatoria.",
+  "aviso": "Realiza pruebas de seguridad solo con autorización por escrito del dueño del sistema y con el alcance acordado de antemano. Esta página trata sobre protección y evaluación autorizada.",
+  "rodape": "Contenido abierto y gratuito de INEMA.CLUB",
+  "img_alt": "Ilustración de la pregunta"
+ },
+ "secoes": [
+  {
+   "id": "ferramentas",
+   "emoji": "🖥️",
+   "titulo": "Herramientas y flujos en la computadora",
+   "resumo": "Cómo organizar aplicaciones, terminal y agentes en el día a día."
+  },
+  {
+   "id": "futuro",
+   "emoji": "🧭",
+   "titulo": "Próximos meses y consultoría",
+   "resumo": "Qué preocupa y dónde están las oportunidades de servicio."
+  },
+  {
+   "id": "dinheiro",
+   "emoji": "💰",
+   "titulo": "Recaudación de fondos",
+   "resumo": "Cuánto recaudar y qué calcular antes."
+  },
+  {
+   "id": "testes",
+   "emoji": "🛡️",
+   "titulo": "Pruebas de seguridad",
+   "resumo": "Frecuencia, estructura del agente y dónde ejecutar el modelo."
+  },
+  {
+   "id": "aprender",
+   "emoji": "🎓",
+   "titulo": "Aprender sobre seguridad y hablar con clientes",
+   "resumo": "Por dónde empezar y cómo acercarse a una empresa."
+  },
+  {
+   "id": "sistemas",
+   "emoji": "🧩",
+   "titulo": "Sistemas de IA a medida",
+   "resumo": "Cuándo vender un sistema y cómo mantenerlo actualizado."
+  },
+  {
+   "id": "modelos",
+   "emoji": "🧠",
+   "titulo": "Acceso a modelos y modelos locales",
+   "resumo": "Programas oficiales, entrenar desde cero y el tamaño adecuado para tu máquina."
+  },
+  {
+   "id": "recursos",
+   "emoji": "🧰",
+   "titulo": "Herramientas mencionadas",
+   "resumo": "La lista de lo que aparece en las respuestas."
+  }
+ ],
+ "perguntas": [
+  {
+   "id": "q01",
+   "secao": "ferramentas",
+   "p": "¿Vale la pena usar una aplicación que controla todos tus agentes desde el celular?",
+   "curta": "Depende de tu forma de trabajar: a algunas personas les ayuda y para otras se convierte en otra fuente de presión.",
+   "texto": [
+    "Este tipo de aplicaciones (Duet, que muestra tus agentes y proyectos en el celular, es un ejemplo) funciona bien para quienes ya tienen las herramientas conectadas mediante servidores MCP (conectores que permiten al asistente de IA usar otros programas, como el correo electrónico, el calendario o una hoja de cálculo) y quieren seguir los proyectos lejos de la computadora.",
+    "El riesgo es el contrario: abrir la aplicación y encontrar diecisiete avisos sobre cosas que aún no has hecho. En vez de organizarte, eso aumenta el estrés.",
+    "La alternativa es abrir intencionalmente la sesión del asistente en la que quieres trabajar ahora, sin que todos los proyectos a medio terminar llamen tu atención."
+   ],
+   "pontos": [
+    "Si la aplicación te ayuda a ocuparte de tus proyectos cuando estás fuera de casa, sigue usándola.",
+    "Si cada notificación te genera culpa, prefiere abrir una sesión a la vez.",
+    "Es una preferencia de flujo de trabajo, no una regla."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Todo en el celular",
+      "itens": [
+       "Avisos todo el día",
+       "Proyectos a medio terminar que te presionan",
+       "Útil cuando estás lejos de la computadora"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Sesión intencional",
+      "itens": [
+       "Tú eliges qué abrir",
+       "Una tarea a la vez",
+       "Menos estrés"
+      ],
+      "tom": "bom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q02",
+   "secao": "ferramentas",
+   "p": "¿Cómo hago que Codex gestione Claude? ¿Necesito integración por API?",
+   "curta": "No necesitas API (la conexión directa entre programas): las dos aplicaciones de escritorio quedan abiertas y Codex interactúa con Claude desde la pantalla.",
+   "texto": [
+    "Con las dos aplicaciones abiertas, le pides a Codex que supervise Claude: que revise lo que produjo, navegue, responda una pregunta, abra otra sesión o destrabe algo que se detuvo durante la noche.",
+    "Lo que hace que esto funcione es el contexto que le das: el objetivo y las decisiones que tomarías en su lugar.",
+    "Atención: para actuar en la pantalla, Codex necesita permiso para controlar la computadora (mouse, teclado, ventanas). Dale ese permiso solo en una máquina y una cuenta sin datos confidenciales abiertos, y supervisa las primeras veces.",
+    "También puedes coordinar ambos desde la línea de comandos, pero las aplicaciones de escritorio ya resuelven el problema sin tener que mantener otro sistema."
+   ],
+   "pontos": [
+    "Sin API: un agente mira la pantalla del otro.",
+    "Explica el objetivo y los criterios para tomar decisiones.",
+    "Controlar la computadora es un permiso amplio: úsalo con cuidado."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "Tú das el contexto",
+     "Codex observa la pantalla",
+     "Claude ejecuta",
+     "Codex revisa y destraba"
+    ]
+   }
+  },
+  {
+   "id": "q03",
+   "secao": "ferramentas",
+   "p": "Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal?",
+   "curta": "Cuando necesitas ver exactamente qué está pasando, paso a paso.",
+   "texto": [
+    "Un ejemplo: sacar las pruebas automáticas de GitHub Actions (el servicio de GitHub que ejecuta tareas en la nube y cobra por el tiempo de uso) y pasarlas a computadoras propias de la oficina. Desde la terminal (con Warp, por ejemplo, que permite acceder a otras máquinas de la red), puedes ver cada solicitud que llega y asegurarte de que cada tarea se ejecute en la computadora correcta.",
+    "En una implementación común no hace falta seguir cada línea de código. Basta con que el resultado funcione y pasen las pruebas adecuadas.",
+    "Nadie necesita copiar la configuración de otra persona. Cada quien tendrá su propia combinación de herramientas; lo importante es que se comuniquen entre sí."
+   ],
+   "pontos": [
+    "Terminal: cuando necesitas ver cada paso.",
+    "Aplicación: cuando basta con ver el resultado y las pruebas.",
+    "Las herramientas que se comunican entre sí valen más que la interfaz «correcta»."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Terminal",
+      "itens": [
+       "Ver cada solicitud que llega",
+       "Elegir la máquina para cada tarea",
+       "Control preciso"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Aplicación de escritorio",
+      "itens": [
+       "Ver el resultado",
+       "Pruebas aprobadas",
+       "Menos mantenimiento"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q04",
+   "secao": "futuro",
+   "p": "En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?",
+   "curta": "La seguridad preocupa más que el entusiasmo por el próximo modelo.",
+   "texto": [
+    "La capacidad actual de los modelos ya alcanza para mucho trabajo útil. El punto de atención es otro: quienes ya saben atacar sistemas empiezan a hacerlo con más automatización y a una escala mucho mayor.",
+    "Al mismo tiempo, las empresas siguen lanzando aplicaciones que no entienden por completo.",
+    "Por eso tiene sentido dedicar más tiempo a proteger lo que ya se construyó, ayudar a las empresas a reconocer sus riesgos y preparar el propio negocio para un entorno más difícil."
+   ],
+   "pontos": [
+    "Los modelos actuales ya resuelven muchas tareas.",
+    "Los ataques automatizados crecen más rápido que la protección.",
+    "Proteger lo que ya existe se volvió una prioridad."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Entusiasma menos",
+      "itens": [
+       "Otro modelo nuevo",
+       "Pequeña mejora frente al actual"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Preocupa más",
+      "itens": [
+       "Ataques a gran escala",
+       "Aplicaciones lanzadas sin entenderlas",
+       "Empresas sin protección"
+      ],
+      "tom": "alerta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q05",
+   "secao": "futuro",
+   "p": "¿Dónde están las oportunidades para quienes venden servicios de IA?",
+   "curta": "En consultoría, asesoría, educación y concientización sobre seguridad, no solo en construir.",
+   "texto": [
+    "Quienes solo desarrollan ya sienten la presión: en sitios para freelancers aparecen proyectos complejos ofrecidos por valores muy bajos. Si tu única propuesta es «yo construyo esto con IA», compites con cada vez más personas y herramientas.",
+    "Las empresas siguen necesitando a alguien que entienda qué quieren lograr, sepa dónde conviene invertir, encuentre los problemas y enseñe al equipo a usar las herramientas de la manera adecuada.",
+    "Todavía hay buenos clientes para desarrollo. Pero conviene prestar más atención a la consultoría empresarial y a la capacitación de equipos."
+   ],
+   "pontos": [
+    "«Yo construyo con IA» por sí solo no te distingue.",
+    "Entender el negocio y enseñar al equipo vale más.",
+    "El desarrollo continúa, pero como parte del servicio."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "Entender el objetivo",
+     "Indicar dónde invertir",
+     "Encontrar los problemas",
+     "Capacitar al equipo"
+    ]
+   }
+  },
+  {
+   "id": "q06",
+   "secao": "dinheiro",
+   "p": "Quienes van a recaudar inversión hoy, ¿deberían buscar capital para 18 meses, 24 meses o más?",
+   "curta": "No hay una cifra fija: el plazo es el tiempo hasta la próxima meta que aumente el valor de la empresa, más un margen. Si puedes, empieza con recursos propios.",
+   "texto": [
+    "Empezar con recursos propios (lo que se conoce como bootstrap) mantiene el control en tus manos.",
+    "Si necesitas inversionistas, usa un criterio práctico para definir el plazo: cuenta cuántos meses faltan para la próxima meta que hará que la empresa valga claramente más (ingresos, clientes, producto terminado) y agrega un margen de unos seis meses para posibles retrasos. Prueba ese plazo en un escenario pesimista; si no alcanza, el capital es insuficiente. Hoy, con una recaudación más lenta, 24 meses suele ser más seguro que 18.",
+    "Más capital te da margen para superar un período difícil, pero una ronda grande con condiciones asfixiantes crea otro problema. Si vas a recaudar unos cuantos millones de dólares, conviene comparar inversionistas ángeles y fondos de capital de riesgo: de dónde viene el dinero, qué esperan a cambio y cuánto control conservarás pesan tanto como el monto anunciado."
+   ],
+   "pontos": [
+    "Plazo = meses hasta la próxima meta + un margen de ~6 meses.",
+    "Prueba el plazo en un escenario pesimista.",
+    "Evalúa juntos el margen financiero y las condiciones."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Recursos propios",
+      "itens": [
+       "Control total",
+       "Crecimiento al ritmo del capital disponible"
+      ],
+      "tom": "bom"
+     },
+     {
+      "t": "Capital externo",
+      "itens": [
+       "Más margen financiero",
+       "Condiciones y expectativas",
+       "Menos control"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q07",
+   "secao": "dinheiro",
+   "p": "¿Qué hay que calcular antes de decidir cuánto capital recaudar?",
+   "curta": "Modela qué harás con el dinero tanto en un escenario favorable como en uno desfavorable.",
+   "texto": [
+    "Responde con cifras: ¿cuáles son los costos fijos mensuales? ¿Cuánto cuesta crecer? Si el producto consigue más clientes, ¿cuánto aumenta la factura de infraestructura? ¿Qué margen necesitas para cubrir retrasos o un contrato que tarda más de lo previsto?",
+    "Haz una simulación optimista y otra pesimista. Después, pregúntate si necesitarás otra ronda.",
+    "Cuidado con la trampa de la valuación (cuánto dice el inversionista que vale la empresa): recaudar capital con una valuación alta y luego necesitar dinero con una valuación más baja puede obligarte a ceder una parte mucho mayor de la empresa de lo que esperabas. La ronda más grande disponible no siempre es la mejor."
+   ],
+   "pontos": [
+    "Costos fijos, costo de crecer, infraestructura por cliente y margen.",
+    "Siempre dos escenarios: favorable y desfavorable.",
+    "Una valuación alta hoy puede salir cara mañana."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "Costos fijos mensuales",
+     "Costo de crecer",
+     "Infraestructura (servidores) por cada cliente nuevo",
+     "Margen para retrasos",
+     "Escenario favorable y desfavorable"
+    ]
+   }
+  },
+  {
+   "id": "q08",
+   "secao": "testes",
+   "p": "¿Con qué frecuencia hay que ejecutar pruebas de seguridad automatizadas?",
+   "curta": "Un ritmo posible: una verificación rápida cada semana y un análisis profundo cada mes.",
+   "texto": [
+    "Un ritmo práctico consiste en dividir las pruebas por niveles: una verificación rápida semanal y un análisis más profundo mensual.",
+    "Un tercer nivel, con pruebas mucho más exhaustivas (y más costosas), puede hacerse cada trimestre. Las herramientas más usadas todavía no ofrecen listo este nivel completo; mientras tanto, un especialista contratado puede encargarse de hacerlo.",
+    "Con el tiempo, guarda los patrones encontrados en cada ronda: así las pruebas serán más útiles y no tendrás que explicarle el mismo enfoque al agente cada vez."
+   ],
+   "pontos": [
+    "Semanal: rápida.",
+    "Mensual: profunda.",
+    "Trimestral: completa, con un especialista si hace falta."
+   ],
+   "diag": {
+    "tipo": "tempo",
+    "marcos": [
+     {
+      "t": "Cada semana",
+      "d": "Verificación rápida"
+     },
+     {
+      "t": "Cada mes",
+      "d": "Análisis profundo"
+     },
+     {
+      "t": "Cada trimestre",
+      "d": "Prueba completa (especialista o herramienta avanzada)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q09",
+   "secao": "testes",
+   "p": "¿Cuál es la diferencia entre un agente de seguridad y un modelo sin censura con algunas herramientas?",
+   "curta": "El modelo es solo una parte; la estructura que lo rodea es la que determina el resultado.",
+   "texto": [
+    "«Modelo sin censura» es un modelo de IA al que alguien le quitó las barreras que lo llevan a rechazar solicitudes riesgosas. Eso por sí solo no lo convierte en una herramienta de seguridad: el software que rodea al modelo define qué herramientas puede usar, qué recuerda, cómo da seguimiento a un hallazgo y qué intenta cuando un método falla.",
+    "Un sistema hecho a medida para pruebas de seguridad le ofrece al modelo un flujo de trabajo mucho más útil que una ventana de chat genérica. Las charlas de conferencias de seguridad, como Black Hat, son una buena base para entender cómo se crean estos agentes y sus herramientas.",
+    "Por eso siempre conviene separar el modelo de la estructura que lo rodea: el mismo modelo da resultados muy distintos según cómo esté construido el sistema."
+   ],
+   "pontos": [
+    "Modelo ≠ sistema.",
+    "Las herramientas, la memoria y la estrategia marcan la diferencia.",
+    "Mismo modelo, distintos resultados."
+   ],
+   "diag": {
+    "tipo": "camadas",
+    "camadas": [
+     "Modelo",
+     "Herramientas",
+     "Memoria",
+     "Qué hacer cuando falla"
+    ]
+   }
+  },
+  {
+   "id": "q10",
+   "secao": "testes",
+   "p": "¿Ejecuto el modelo en mi máquina, con un proveedor o en un servicio como RunPod?",
+   "curta": "Son tres formas de acceder al modelo: más control de un lado y más comodidad del otro.",
+   "texto": [
+    "Ejecutarlo por tu cuenta te da más control sobre la configuración. Un servicio alojado se encarga de la infraestructura y cobra por esa comodidad. RunPod, un servicio que alquila por hora computadoras con una tarjeta gráfica (GPU) potente, es una opción para alojar el modelo cuando tu máquina no puede con la tarea.",
+    "Distingue dónde se ejecuta el modelo de dónde se ejecutan las herramientas. Llevar el modelo a la nube no traslada automáticamente el resto del flujo de pruebas.",
+    "Y siempre: realiza pruebas solo con permiso del dueño del sistema y con el alcance (qué se puede y qué no se puede probar) acordado por escrito antes de empezar."
+   ],
+   "pontos": [
+    "Local = control.",
+    "Proveedor = comodidad con costo.",
+    "El modelo y las herramientas pueden estar en lugares distintos."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "En tu máquina",
+      "itens": [
+       "Control total",
+       "Depende de tu hardware"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Proveedor",
+      "itens": [
+       "Ellos se encargan de la infraestructura",
+       "Pagas por la comodidad"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Nube alquilada",
+      "itens": [
+       "GPU bajo demanda",
+       "Tú lo configuras"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q11",
+   "secao": "testes",
+   "p": "¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia?",
+   "curta": "Sí: con los modelos pequeños, sé mucho más explícito.",
+   "texto": [
+    "Los modelos de vanguardia entienden mejor lo que quisiste decir, así que puedes dejar más cosas implícitas.",
+    "Con modelos pequeños, conviene dar objetivos más claros, más contexto y más orientación cuando se atascan.",
+    "En un trabajo de seguridad, todo empieza con la pregunta concreta del cliente: ¿están expuestos los datos de sus clientes? ¿Se puede burlar una barrera de pago? ¿O se trata de un análisis general? Son trabajos distintos, y la solicitud y el alcance deben reflejarlo."
+   ],
+   "pontos": [
+    "Modelo de vanguardia: puedes dejar cosas implícitas.",
+    "Modelo pequeño: objetivo, contexto y orientación.",
+    "El alcance nace de la pregunta del cliente."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Modelo de vanguardia",
+      "itens": [
+       "Solicitud breve",
+       "Entiende lo implícito"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Modelo pequeño",
+      "itens": [
+       "Objetivo claro",
+       "Más contexto",
+       "Orientación cuando se atasca"
+      ],
+      "tom": "bom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q12",
+   "secao": "testes",
+   "p": "¿El agente se vuelve «más inteligente» a medida que prueba? ¿Y tratar de cambiar un precio equivale a lograrlo?",
+   "curta": "Intentarlo no es demostrarlo: un intento solo cuenta cuando el servidor lo acepta de verdad.",
+   "texto": [
+    "Piensa en una prueba autorizada en una tienda en línea pequeña: el agente intenta comprar un producto cambiando el precio en el proceso.",
+    "Hay una gran diferencia entre que el agente intente algo y demostrar que funcionó. Ver un intento de cambiar un precio no demuestra que el servidor (la computadora de la tienda que registra el pedido de verdad) haya aceptado el cambio.",
+    "Durante las pruebas, el sistema reúne información: un método que falló puede revelar una dirección o un detalle que valga la pena investigar en el siguiente intento. En la práctica, sigue siendo útil que una persona guíe al agente; anota qué funcionó para repetir la prueba sin tener que explicarlo todo de nuevo."
+   ],
+   "pontos": [
+    "Intento ≠ prueba.",
+    "Cada fallo puede enseñar algo para el siguiente intento.",
+    "Todavía hace falta que una persona lo guíe."
+   ],
+   "diag": {
+    "tipo": "ciclo",
+    "passos": [
+     "Intentar",
+     "Observar la respuesta",
+     "Comprobarlo en el servidor",
+     "Aprender para la próxima"
+    ]
+   }
+  },
+  {
+   "id": "q13",
+   "secao": "aprender",
+   "p": "¿Necesito ser bueno programando con IA antes de aprender sobre seguridad?",
+   "curta": "No necesariamente: empieza por lo que quieres hacer.",
+   "texto": [
+    "Construir algo sin revisar los detalles de ingeniería e inspeccionar un sistema en busca de fallas son actividades muy distintas. La seguridad exige atención a los detalles.",
+    "Convertirte en desarrollador y luego volver a formarte en seguridad requiere mucho trabajo y quizá ni siquiera te interese.",
+    "A algunas personas les va mejor enseñando, ofreciendo consultoría o ayudando a las empresas a darse cuenta de cuándo necesitan un especialista. Elige tu función antes de empezar otro plan de estudios largo."
+   ],
+   "pontos": [
+    "Construir e inspeccionar son trabajos distintos.",
+    "Elige tu función antes del curso.",
+    "Enseñar y orientar también son opciones."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Enseñar",
+      "itens": [
+       "Explicar riesgos",
+       "Capacitar equipos"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Consultoría",
+      "itens": [
+       "Diagnosticar",
+       "Recomendar un especialista"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Especialista",
+      "itens": [
+       "Pruebas técnicas",
+       "Muchos detalles"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q14",
+   "secao": "aprender",
+   "p": "¿Cómo puedo aprender sobre seguridad? ¿Hay algún curso recomendado?",
+   "curta": "Aprende probando tus propias aplicaciones y leyendo lo que intentan hacer los agentes; antes, elige entre seguridad ofensiva y defensiva.",
+   "texto": [
+    "Gran parte del aprendizaje consiste en probar tus propias aplicaciones y leer, paso a paso, lo que intentó hacer el agente.",
+    "Cuando encuentres algo que no entiendes, detente e investiga: ¿qué significa ese término? ¿Por qué probó ese camino? ¿Qué impediría que ocurriera ese problema?",
+    "Decide también si te interesa la seguridad ofensiva (atacar para encontrar fallas, con autorización) o la defensiva (proteger); los cursos son distintos. Y sé transparente con los clientes sobre tu experiencia: no tener certificación no es un problema; fingir que eres especialista en todo sí lo es."
+   ],
+   "pontos": [
+    "Prueba lo que es tuyo y lee los pasos del agente.",
+    "¿Dejaste de entender? Investiga en ese momento.",
+    "Ofensiva o defensiva: elige antes del curso."
+   ],
+   "diag": {
+    "tipo": "ciclo",
+    "passos": [
+     "Probar tu propia aplicación",
+     "Leer lo que hizo el agente",
+     "Detenerte en lo que no entiendes",
+     "Investigar y tomar notas"
+    ]
+   }
+  },
+  {
+   "id": "q15",
+   "secao": "aprender",
+   "p": "¿Cómo acercarse a una empresa para hablar de posibles problemas de seguridad?",
+   "curta": "Nunca llegues diciendo que su sistema es pésimo: ofrece ayuda para revisarlo y pide permiso.",
+   "texto": [
+    "Una mejor manera de acercarse: las empresas de su sector están enfrentando ciertos problemas; ¿les gustaría recibir ayuda para verificar si también les afectan?",
+    "Da un motivo para conversar. Pide permiso. Explica qué puedes revisar y para qué tienes preparación.",
+    "Llegar diciendo «encontré todos sus defectos» es una pésima forma de empezar una relación."
+   ],
+   "pontos": [
+    "Habla del sector, no de sus defectos.",
+    "Pide permiso antes de revisar el sistema.",
+    "Di claramente qué sabes hacer."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "No hagas esto",
+      "itens": [
+       "«Su sistema es pésimo»",
+       "«Encontré todos sus defectos»"
+      ],
+      "tom": "alerta"
+     },
+     {
+      "t": "Haz esto",
+      "itens": [
+       "«Las empresas de su sector están enfrentando X»",
+       "«¿Quieren ayuda para revisarlo?»",
+       "Pide permiso"
+      ],
+      "tom": "bom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q16",
+   "secao": "sistemas",
+   "p": "¿Todavía hay mercado para vender un «sistema operativo de IA» a medida?",
+   "curta": "Puede haberlo, pero «es un sistema con IA» por sí solo no convence a nadie.",
+   "texto": [
+    "Puede que la empresa ya tenga una herramienta que cubra todo lo que necesita. Decir que tu versión se puede personalizar más quizá no le haga ninguna diferencia.",
+    "Un sistema empresarial básico sirve para que las personas construyan sobre él; eso no significa que todas las empresas necesiten a alguien que les instale exactamente ese sistema.",
+    "La oferta se vuelve más sólida como parte de un servicio más amplio: entender el negocio, descubrir qué hace falta y entregar el sistema si resuelve ese problema. Un recurso adicional, por sí solo, no genera demanda."
+   ],
+   "pontos": [
+    "Una nueva función no genera demanda.",
+    "Empieza por el problema del negocio.",
+    "Incluye el sistema si resuelve el problema."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "Entender el negocio",
+     "Encontrar lo que falta",
+     "¿El sistema lo resuelve?",
+     "Entregar"
+    ]
+   }
+  },
+  {
+   "id": "q17",
+   "secao": "sistemas",
+   "p": "¿Cómo mantener actualizados un servidor MCP y una CLI cuando cambia la API?",
+   "curta": "Incluye esa verificación en el proceso de lanzamiento.",
+   "texto": [
+    "Primero, los términos: la API es la puerta que ofrece tu sistema para que otros programas se comuniquen con él. El servidor MCP (el conector que usan los asistentes de IA) y la CLI (la versión de línea de comandos que se usa en la terminal) son dos formas de usar esa misma puerta.",
+    "Escribe en AGENTS.md (el archivo de instrucciones que los agentes de programación leen al abrir el proyecto) una regla sencilla: cuando cambie la API, revisa el servidor MCP y la CLI y aplica los cambios necesarios.",
+    "La API es la base de la que dependen esas interfaces. Cambiar la base y olvidar lo que se construyó encima se convierte en un problema de organización y mantenimiento.",
+    "Cada lanzamiento termina solo cuando las interfaces relacionadas también incorporan el cambio."
+   ],
+   "pontos": [
+    "Incluye una regla en AGENTS.md.",
+    "La API es la base; MCP y CLI se construyen encima.",
+    "El lanzamiento solo se cierra cuando todo está actualizado."
+   ],
+   "diag": {
+    "tipo": "camadas",
+    "camadas": [
+     "API (la base)",
+     "Servidor MCP",
+     "CLI",
+     "Regla en AGENTS.md"
+    ]
+   }
+  },
+  {
+   "id": "q18",
+   "secao": "modelos",
+   "p": "¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura?",
+   "curta": "No: un flujo de seguridad aprobado por el proveedor y un modelo al que le quitaron las barreras son cosas distintas.",
+   "texto": [
+    "Algunos proveedores de IA tienen programas para profesionales de seguridad: te identificas, explicas el trabajo y el proveedor habilita un uso más amplio, con reglas y supervisión. Un modelo al que le quitaron las barreras no ofrece nada de eso.",
+    "En el trabajo defensivo, deja claro qué es tuyo, qué autorizó el cliente y qué estás probando. No esperes que el proveedor adivine el contexto de una solicitud ambigua.",
+    "Una diferencia práctica: en el programa del proveedor, pagas por el uso y el proveedor se encarga del alojamiento; el modelo propio lo alojas y mantienes tú."
+   ],
+   "pontos": [
+    "Programa aprobado ≠ modelo sin barreras.",
+    "El contexto y la autorización siempre deben ser explícitos.",
+    "En el programa, el proveedor se encarga de la operación."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Programa del proveedor",
+      "itens": [
+       "Aprobado y con reglas",
+       "Contexto declarado",
+       "Autorización del cliente"
+      ],
+      "tom": "bom"
+     },
+     {
+      "t": "Modelo sin barreras",
+      "itens": [
+       "Restricciones eliminadas",
+       "Sin supervisión",
+       "Mayor riesgo"
+      ],
+      "tom": "alerta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q19",
+   "secao": "modelos",
+   "p": "¿Todavía vale la pena aprender a construir un modelo desde cero?",
+   "curta": "Entender cómo funciona es útil; gastar dinero en entrenarlo desde cero requiere un motivo claro.",
+   "texto": [
+    "Ten un motivo para el proyecto de entrenamiento. Un modelo pequeño para una tarea específica es algo muy distinto a intentar crear otro modelo de uso general.",
+    "Para la mayoría, lo más útil es aprender a adaptar modelos que ya existen y obtener de ellos el comportamiento que necesitas.",
+    "Y desconfía de las afirmaciones sobre modelos que «mejoran solos»: no toda promesa de ese tipo demuestra que eso ya ocurra como la gente se lo imagina."
+   ],
+   "pontos": [
+    "Entrena desde cero solo si tienes un motivo.",
+    "Adaptar un modelo existente suele resolver más.",
+    "«Mejora solo» requiere pruebas."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Entrenar desde cero",
+      "itens": [
+       "Costoso",
+       "Tiene sentido para una tarea específica"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Adaptar lo que ya existe",
+      "itens": [
+       "Más económico",
+       "Comportamiento a medida"
+      ],
+      "tom": "bom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "q20",
+   "secao": "modelos",
+   "p": "¿Con qué tamaño de modelo local conviene empezar en una Mac con 48 GB de RAM?",
+   "curta": "Empieza con unos 15 a 20 mil millones de parámetros para tener margen.",
+   "texto": [
+    "Los parámetros son los «números aprendidos» del modelo; cuantos más parámetros tiene, más memoria ocupa. Una regla práctica aproximada es reservar para el modelo cerca de la mitad de la RAM: en este caso, unos 24 GB. Es una regla conservadora para empezar (la Mac permite usar más), no un límite técnico.",
+    "La cuenta: en la versión comprimida más común (cuantizada a 4 bits), cada mil millones de parámetros ocupa alrededor de 0,6 GB. Un modelo de 20 mil millones ocupa cerca de 12 GB y el resto de los 24 GB cubre la memoria de la conversación. El sistema y los demás programas siguen teniendo la otra mitad.",
+    "No elijas de entrada el modelo más grande que quepa en la máquina: con suficiente margen, la computadora sigue siendo usable mientras se ejecuta el modelo. En Mac, busca la versión MLX del modelo, diseñada para los chips de Apple."
+   ],
+   "pontos": [
+    "48 GB ÷ 2 ≈ 24 GB para el modelo.",
+    "4 bits: ~0,6 GB por cada mil millones → 20 mil millones ≈ 12 GB.",
+    "En Mac, usa la versión MLX."
+   ],
+   "diag": {
+    "tipo": "barras",
+    "unidade": "GB",
+    "barras": [
+     {
+      "t": "RAM de la Mac",
+      "v": 48
+     },
+     {
+      "t": "Reserva para el modelo (la mitad)",
+      "v": 24
+     },
+     {
+      "t": "Modelo de 20 mil millones a 4 bits",
+      "v": 12
+     }
+    ],
+    "nota": "Lo que sobra de la reserva se destina a la memoria de la conversación. Valores aproximados."
+   }
+  }
+ ],
+ "ferramentas": [
+  {
+   "t": "Aplicaciones de escritorio de Codex y Claude",
+   "d": "Una ayuda a supervisar y destrabar a la otra desde la pantalla."
+  },
+  {
+   "t": "Warp",
+   "d": "Terminal para acceder a otras máquinas de la red."
+  },
+  {
+   "t": "Pruebas en computadoras propias",
+   "d": "Trasladar tareas de prueba de GitHub Actions a máquinas de la oficina (por ejemplo, una Mac mini) y ahorrar."
+  },
+  {
+   "t": "Pruebas de seguridad por niveles",
+   "d": "Verificación rápida semanal, análisis profundo mensual y un nivel completo en desarrollo."
+  },
+  {
+   "t": "RunPod",
+   "d": "Una opción para alojar tu propio modelo en una GPU alquilada."
+  },
+  {
+   "t": "Charlas de Black Hat",
+   "d": "Material de base sobre agentes de seguridad a medida y sus herramientas."
+  },
+  {
+   "t": "Cursos de seguridad",
+   "d": "Primero elige: seguridad ofensiva (con autorización) o defensiva."
+  },
+  {
+   "t": "Modelos MLX",
+   "d": "Versiones de modelos optimizadas para ejecutarse en Mac."
+  }
+ ]
+}
