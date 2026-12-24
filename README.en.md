@@ -46,6 +46,12 @@ scripts/gerar-imagens.sh q21
 
 (only missing ones are generated, via Codex image_gen).
 
+## How much it costs
+
+Nothing. The 20 answers and the detailed explanations are free and open, with no subscription and no usage fees. You only spend money if you choose to use one of the paid tools mentioned in the answers on your own. In that case, check the price on the official website.
+
+- **📦 What you use:** Just a browser, to read the finished pages. Reading doesn't use up the limit of any AI plan.
+
 ## The process, start to finish
 
 1. 🧠 Session with Nei: pick the questions and rewrite the answers in `conteudo/pt.json`.

@@ -46,6 +46,12 @@ scripts/gerar-imagens.sh q21
 
 (solo se generan las que faltan, con Codex image_gen).
 
+## Cuánto cuesta
+
+Nada. Las 20 respuestas y las explicaciones detalladas son gratuitas y abiertas, sin suscripción y sin cobro por uso. Solo hay gasto si decides usar por tu cuenta alguna herramienta de pago mencionada en las respuestas. En ese caso, revisa el precio en el sitio oficial.
+
+- **📦 Lo que usas:** Solo el navegador, para leer las páginas ya listas. Leer no consume el límite de ningún plan de IA.
+
 ## El proceso, de principio a fin
 
 1. 🧠 Sesión con Nei: elegir las preguntas y reescribir las respuestas en `conteudo/pt.json`.
